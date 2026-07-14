@@ -60,7 +60,7 @@
     align: (left, left),
     text(weight: "bold")[Autor:], [],
         "Borjas Bernaola, Marcelo", "202510059",
-    text(weight: "bold")[Repositorio:], link("https://github.com/gmborjasb/ML_ExamenFinal")[GitHub - ML_ExamenFinal]
+    text(weight: "bold")[Repositorio:], link("https://github.com/gmborjasb/ML_ExamenFinal")[https://github.com/gmborjasb/ML_ExamenFinal]
   )
   
   #v(8em)
