@@ -59,7 +59,8 @@
     column-gutter: 2em,
     align: (left, left),
     text(weight: "bold")[Autor:], [],
-    "Borjas Bernaola, Marcelo", "202510059"
+        "Borjas Bernaola, Marcelo", "202510059",
+    text(weight: "bold")[Repositorio:], link("https://github.com/gmborjasb/ML_ExamenFinal")[GitHub - ML_ExamenFinal]
   )
   
   #v(8em)
